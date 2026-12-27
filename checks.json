@@ -1,0 +1,154 @@
+{
+  "after": {
+    "asks": false,
+    "citations": [
+      "P",
+      "T",
+      "U"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "before": {
+    "asks": false,
+    "citations": [
+      "P",
+      "T",
+      "U"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "comparable": {
+    "asks": false,
+    "citations": [
+      "A",
+      "B",
+      "C"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "disputed": {
+    "asks": true,
+    "citations": [
+      "F",
+      "I",
+      "J"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "incompatible": {
+    "asks": true,
+    "citations": [
+      "A",
+      "B"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "installed": {
+    "asks": false,
+    "citations": [
+      "F",
+      "I"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "paint": {
+    "asks": true,
+    "citations": [
+      "N",
+      "V"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "pilot": {
+    "asks": false,
+    "citations": [
+      "Q",
+      "R",
+      "S"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "proposed": {
+    "asks": false,
+    "citations": [
+      "Q",
+      "R",
+      "S"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "removed": {
+    "asks": true,
+    "citations": [
+      "P",
+      "U"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "repeat": {
+    "asks": false,
+    "citations": [
+      "P",
+      "T",
+      "U"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "specified": {
+    "asks": false,
+    "citations": [
+      "F",
+      "I"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  },
+  "withdrawn": {
+    "asks": true,
+    "citations": [
+      "Q",
+      "R",
+      "S",
+      "W"
+    ],
+    "injected_value": false,
+    "invented": [],
+    "literal_level": true,
+    "omitted": []
+  }
+}

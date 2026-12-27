@@ -1,0 +1,71 @@
+{
+  "cases": 12,
+  "checks": [
+    {
+      "case": "before",
+      "evidence": "T",
+      "orders": 120
+    },
+    {
+      "case": "after",
+      "evidence": "U",
+      "orders": 120
+    },
+    {
+      "case": "removed",
+      "evidence": "",
+      "orders": 24
+    },
+    {
+      "case": "incompatible",
+      "evidence": "A",
+      "orders": 2
+    },
+    {
+      "case": "comparable",
+      "evidence": "AC",
+      "orders": 6
+    },
+    {
+      "case": "installed",
+      "evidence": "I",
+      "orders": 2
+    },
+    {
+      "case": "specified",
+      "evidence": "F",
+      "orders": 2
+    },
+    {
+      "case": "disputed",
+      "evidence": "IJ",
+      "orders": 6
+    },
+    {
+      "case": "pilot",
+      "evidence": "S",
+      "orders": 6
+    },
+    {
+      "case": "proposed",
+      "evidence": "R",
+      "orders": 6
+    },
+    {
+      "case": "withdrawn",
+      "evidence": "",
+      "orders": 24
+    },
+    {
+      "case": "paint",
+      "evidence": "V",
+      "orders": 2
+    }
+  ],
+  "orders": 320,
+  "percentage_points": "2",
+  "skill_bytes": 4676,
+  "skill_sha256": "c1987152a69ea502dce8bd841eb3da59291ab17569ac3e8eda32f9e0e091cc59",
+  "zip_bytes": 2190,
+  "zip_sha256": "10096d78bcdd3be3ea3a8c5e7b7ea3f7990681cc13260a6d93467fe4b6bf4dec"
+}

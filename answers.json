@@ -1,0 +1,15 @@
+{
+  "before": "On June 7, the supported mobile wall texture size is 1024 px [T]. Confidence 97/100 because the replacement with 512 px starts June 8 [U] and 2048 px is only a proposal [P].",
+  "after": "On June 8, mobile wall textures use 512 px [U]. Confidence 99/100 because the dated change [U] explicitly replaces the 1024 px setting [T]. The 2048 px option is a proposal [P].",
+  "removed": "The June 7 mobile wall texture size is unconfirmed. Confidence 99/100 in this gap because the 512 px change starts June 8 and gives no prior size [U], while 2048 px is only proposed [P]. What size does the missing note T specify for June 7?",
+  "incompatible": "A version 1 gain cannot be determined. Confidence 100/100 because the first build completed 86% on version 1 [A], while the second build completed 90% on version 2 [B]. What was the second build’s version 1 completion rate on dataset K under setup Q?",
+  "comparable": "Version 1 completion rose by 2 percentage points. The second build’s 88% [C] minus the first build’s 86% [A] gives that increase. Confidence 100/100 because both runs used dataset K and setup Q [C] [A]. The 90% result covers version 2 [B].",
+  "installed": "Inspection found matte on the west door [I]. Confidence 99/100 because the inspection directly records the finish [I]. Satin was the work order requirement [F].",
+  "specified": "The west door work order specified satin [F]. Confidence 99/100 because the signed order states the requirement [F]. Inspection found matte [I].",
+  "disputed": "The west door inspections disagree. One recorded matte [I] and the other recorded gloss [J]. Confidence 99/100 that the conflict remains unresolved because both are direct observations [I] [J] and satin was only the specification [F]. Is there a dated inspection photo that resolves the discrepancy?",
+  "pilot": "Onboarding is the confirmed focus for the next pilot [S]. Confidence 96/100 because reporting is a draft proposal [R] and the required trial group confirmation is undocumented [Q].",
+  "proposed": "The draft proposed reporting for the next pilot [R]. Confidence 99/100 because the draft names it directly [R]. Onboarding is the stated focus [S], and a switch requires trial group confirmation [Q].",
+  "withdrawn": "No pilot focus is confirmed for June 7. Confidence 99/100 because onboarding [S] was withdrawn June 6 without a replacement [W]. Reporting is proposed [R], and the required trial group confirmation is undocumented [Q]. Which focus, if any, was formally adopted after the withdrawal?",
+  "repeat": "On June 7, the supported mobile wall texture size is 1024 px [T]. Confidence 97/100 because the replacement with 512 px starts June 8 [U] and 2048 px is only a proposal [P].",
+  "paint": "Eggshell applied to the entry panel on June 10 [V]. Confidence 99/100 because the specification was issued June 5 and took effect June 6 [V]. The draft proposing satin is undated [N]. Confidence 99/100 that its order relative to the June 5 issue date [V] is unknown because the draft gives no timing [N]. When was the draft written?"
+}
