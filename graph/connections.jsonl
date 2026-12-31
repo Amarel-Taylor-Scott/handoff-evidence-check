@@ -1,0 +1,8 @@
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/README.md#install-via-skills-cli", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/README.md#verification", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/README.md#what-it-does", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/SKILL.md", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/SKILL.md", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check/skills/handoff-evidence-check/SKILL.md", "kind": "same_as", "strength": 100, "how": "the same bytes"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/skills", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/skills/handoff-evidence-check/SKILL.md", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/handoff-evidence-check/smoke.py", "to": "github:Amarel-Taylor-Scott/handoff-evidence-check", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -1,0 +1,24 @@
+# handoff-evidence-check
+
+> Zero-server Agent Skill that reconciles conflicting handoff notes with source labels, date checks, and confidence levels (MIT).
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Install via Skills CLI](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/README.md#install-via-skills-cli): Or drop SKILL.md into your agent's skills folder.
+- [What it does](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/README.md#what-it-does): Give your assistant the notes behind a handoff. Get the answer that applies to this job, a line pointing to the evidence, a confidence level from 0 to 100 on disputed points, and a clear warning when a newer suggestion is still an undated draft.
+- [Verification](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/README.md#verification): For persistent cross-workspace memory across your team's bots and agents, see Teleion Org Brain.
+
+## Parts
+
+- [handoff-evidence-check](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/SKILL.md): Reconcile conflicting handoff notes for a specific question. Use when a project change, proposed update or test result could be mistaken for the current answer.
+- [handoff-evidence-check](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/skills/handoff-evidence-check/SKILL.md): Reconcile conflicting handoff notes for a specific question. Use when a project change, proposed update or test result could be mistaken for the current answer.
+- [smoke.py](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/smoke.py): Offline packaging and structured examples. No inference or network calls. File smoke.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/handoff-evidence-check/blob/main/graph/connections.jsonl): what belongs to what
